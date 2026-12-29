@@ -1,0 +1,8 @@
+{
+  "layer0_name": "model.layers.0.self_attn.attn",
+  "compilation_mode": "3",
+  "orig_query_quant_was_none": true,
+  "spy_calls_during_compiled_inference": 0,
+  "spy_calls_on_direct_call": 1,
+  "trap_confirmed": true
+}

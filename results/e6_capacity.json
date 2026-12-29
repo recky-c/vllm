@@ -1,0 +1,14 @@
+{
+  "p1": {
+    "enable_extensible_kv_cache_config": false,
+    "extensible_kv_cache_is_none": true,
+    "num_gpu_blocks": 910
+  },
+  "p2": {
+    "capacity_blocks": 2071,
+    "committed_init": 1992,
+    "requested_commit": 4142,
+    "committed_after": 2071,
+    "clamped_to_capacity": true
+  }
+}

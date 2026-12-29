@@ -1,0 +1,6 @@
+{
+  "source_note": "If NixlConnector fails to init without peer, finding 5 stays source-only.",
+  "init_ok": true,
+  "extensible_enabled": false,
+  "registers_kv_cache_memory": true
+}

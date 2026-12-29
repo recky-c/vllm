@@ -1,0 +1,49 @@
+{
+  "server_ready": true,
+  "probe_groups": {
+    "results": [
+      {
+        "rank": 0,
+        "dp_rank": 0,
+        "world_size": 2,
+        "world_ranks": [
+          0,
+          1
+        ],
+        "tp_world_size": 1,
+        "pp_world_size": 1,
+        "dp_world_size": 2,
+        "num_committed": 4000
+      },
+      {
+        "rank": 0,
+        "dp_rank": 1,
+        "world_size": 2,
+        "world_ranks": [
+          0,
+          1
+        ],
+        "tp_world_size": 1,
+        "pp_world_size": 1,
+        "dp_world_size": 2,
+        "num_committed": 4000
+      }
+    ]
+  },
+  "min_on_dp0_only": {
+    "results": [
+      {
+        "dp_rank": 0,
+        "timeout_s": 25.0,
+        "blocked": true,
+        "result": {}
+      },
+      {
+        "dp_rank": 1,
+        "skipped": true,
+        "blocked": false
+      }
+    ]
+  },
+  "min_on_dp0_only_elapsed_s": 25.01
+}

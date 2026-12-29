@@ -1,0 +1,86 @@
+{
+  "case": "qwen3_4b_tp2",
+  "config": {
+    "model": "$MODEL_ROOT/Qwen3-4B",
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.35,
+    "dtype": "bfloat16",
+    "compiled": true,
+    "cold_parity": true,
+    "num_prompts": 8,
+    "max_tokens": 32,
+    "cycles": 5
+  },
+  "mp_mode": "0",
+  "init_states": [
+    {
+      "rank": 0,
+      "num_committed": 5840,
+      "capacity": 5967,
+      "phys_bytes": 27556577280,
+      "base_ptr": "0x3460000000",
+      "captures": 1
+    },
+    {
+      "rank": 1,
+      "num_committed": 5840,
+      "capacity": 5967,
+      "phys_bytes": 27556577280,
+      "base_ptr": "0x3460000000",
+      "captures": 1
+    }
+  ],
+  "scheduler_blocks_init": 5840,
+  "n_init": 5840,
+  "n_half": 2920,
+  "baseline_stock_vs_stock": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0,
+    "diffs": []
+  },
+  "scheduler_blocks_verified": true,
+  "base_ptr_stable_all_ranks": true,
+  "captures_unchanged_all_ranks": true,
+  "shrink_rpc_ms_median": 72.2,
+  "grow_rpc_ms_median": 11.37,
+  "shrink_total_ms_median": 75.45,
+  "grow_total_ms_median": 16.31,
+  "half_vs_ref1": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0,
+    "diffs": []
+  },
+  "half_vs_ref2": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0,
+    "diffs": []
+  },
+  "regrow_vs_ref1": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0,
+    "diffs": []
+  },
+  "regrow_vs_ref2": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0,
+    "diffs": []
+  },
+  "half_vs_regrow": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0,
+    "diffs": []
+  },
+  "parity_half_vs_cold": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0,
+    "diffs": []
+  },
+  "ok": true
+}

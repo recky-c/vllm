@@ -1,0 +1,25 @@
+{
+  "no_move": {
+    "move_scales_to_device": false,
+    "generate_ok": false,
+    "error_type": "CUDADialectError",
+    "error": "\n\u001b[91m\u001b[1merror:\u001b[0m cudaErrorIllegalAddress (error code: 700) \n \n\n\u001b[0m\n  \u001b[94m= note:\u001b[0m error code 700\n  \u001b[94m= note:\u001b[0m \n- \u001b[1mError name: cudaErrorIllegalAddress\n- Error code: 700\n- CUDA_TOOLKIT_PATH: not set\n- Target SM ARCH: unknown (unspecified)\u001b[0m\n\n\u001b[94m\ud83d\udcca GPU Information:\u001b[0m\n\u001b[1m- CUDA devices available: 2 (current: <CUdevice 0>)\n- Architecture: \u001b[94mHopper\u001b[0m (\u001b[92msm_90a\u001b[0m)\n- Compatible SM archs: \u001b[92msm_90a\u001b[0m\n- Total Memory: \u001b[94m95.08 GB\u001b[0m\n\n",
+    "traceback_tail": "ompute_tile_cumsum.compile_cache[compile_key](\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        cu_total_m_blocks,\n        ^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n        virtual_batch_idx,\n        ^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/usr/local/lib/python3.14/dist-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/cutlass_dsl/tvm_ffi_provider.py\", line 1084, in __call__\n    return self._kwargs_wrapper(*args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 3, in wrapper\n  File \"python/tvm_ffi/cython/function.pxi\", line 968, in tvm_ffi.core.Function.__call__\n  File \"<unknown>\", line 0, in CuteDSLRT_TVMFFISetRaisedCudaError\ncutlass.cutlass_dsl.tvm_ffi_provider.CUDADialectError: \n\u001b[91m\u001b[1merror:\u001b[0m cudaErrorIllegalAddress (error code: 700) \n \n\n\u001b[0m\n  \u001b[94m= note:\u001b[0m error code 700\n  \u001b[94m= note:\u001b[0m \n- \u001b[1mError name: cudaErrorIllegalAddress\n- Error code: 700\n- CUDA_TOOLKIT_PATH: not set\n- Target SM ARCH: unknown (unspecified)\u001b[0m\n\n\u001b[94m\ud83d\udcca GPU Information:\u001b[0m\n\u001b[1m- CUDA devices available: 2 (current: <CUdevice 0>)\n- Architecture: \u001b[94mHopper\u001b[0m (\u001b[92msm_90a\u001b[0m)\n- Compatible SM archs: \u001b[92msm_90a\u001b[0m\n- Total Memory: \u001b[94m95.08 GB\u001b[0m\n\n\n"
+  },
+  "move": {
+    "move_scales_to_device": true,
+    "switch_info": {
+      "target_dtype": "fp8",
+      "num_blocks": 5224,
+      "bytes_per_block": 131072,
+      "total_ms": 11340.95,
+      "release_ms": 41.43,
+      "capture_ms": 11260.31,
+      "layer0_dtype": "fp8",
+      "layer0_has_query_quant": true,
+      "layer0_q_scale_device": "cuda:0"
+    },
+    "generate_ok": true,
+    "sample_text": " Virtual memory management in GPU drivers involves allocating"
+  }
+}

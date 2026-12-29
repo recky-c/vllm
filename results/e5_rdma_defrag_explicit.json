@@ -1,0 +1,19 @@
+{
+  "source_note": "If NixlConnector fails to init without peer, finding 5 stays source-only.",
+  "init_ok": true,
+  "extensible_enabled": true,
+  "registers_kv_cache_memory": true,
+  "base_ptr_init": "0x402000000",
+  "num_physical_chunks_init": 36,
+  "physical_bytes_init": 23857201152,
+  "num_physical_chunks_after_shrink": 36,
+  "physical_bytes_after_shrink": 11928600576,
+  "canary_before_sum": 368640,
+  "canary_after_defrag_grow_sum": 0,
+  "canary_survived": false,
+  "canary_zeroed": true,
+  "num_physical_chunks_after_grow": 36,
+  "physical_bytes_after_grow": 23857201152,
+  "base_ptr_after_grow": "0x402000000",
+  "control_non_defrag_canary_survived": true
+}

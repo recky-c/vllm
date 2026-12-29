@@ -1,0 +1,124 @@
+{
+  "case": "mamba",
+  "config": {
+    "model": "$MODEL_ROOT/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8",
+    "max_model_len": 2048,
+    "gpu_memory_utilization": 0.7,
+    "trust_remote_code": true,
+    "dtype": "auto",
+    "cold_half_parity": true
+  },
+  "n_init": 2436,
+  "n_half": 1218,
+  "group_block_sizes_init": [
+    4224,
+    4224,
+    4224,
+    4224,
+    4224
+  ],
+  "needs_zeroing_init": true,
+  "kv_block_zeroer_init": true,
+  "baseline_stock_vs_stock": {
+    "exact": 1,
+    "total": 4,
+    "max_lp_diff": 1.343478
+  },
+  "resize": {
+    "base_ptr_stable": true,
+    "captures_before": 1,
+    "captures_after": 1,
+    "shrink_ms_median": 40.11,
+    "grow_ms_median": 39.62
+  },
+  "half_vs_ref1": {
+    "exact": 1,
+    "total": 4,
+    "max_lp_diff": 1.387795
+  },
+  "half_vs_ref2": {
+    "exact": 2,
+    "total": 4,
+    "max_lp_diff": 1.124684
+  },
+  "regrow_vs_ref1": {
+    "exact": 3,
+    "total": 4,
+    "max_lp_diff": 0.318719
+  },
+  "regrow_vs_ref2": {
+    "exact": 1,
+    "total": 4,
+    "max_lp_diff": 1.3072
+  },
+  "dtype_switch_fp8": {
+    "block_size_before": 4224,
+    "mamba_block_size_before": 4224,
+    "group_block_sizes_before": [
+      4224,
+      4224,
+      4224,
+      4224,
+      4224
+    ],
+    "num_attention_layers": 6,
+    "draft_attn_layer_names_count": 0,
+    "draft_layers_in_attn_map": [],
+    "extensible_used": false,
+    "total_ms": 5268.19,
+    "num_blocks_after": 2700,
+    "bytes_per_block_after": 10813440,
+    "block_size_after": 4224,
+    "mamba_block_size_after": 4224,
+    "group_block_sizes_after": [
+      4224,
+      4224,
+      4224,
+      4224,
+      4224
+    ],
+    "needs_kv_cache_zeroing": true,
+    "kv_block_zeroer_built": true,
+    "sample_outputs": [
+      " Then give a short example of how a driver might handle page faults when swappin",
+      " Provide code. Probably also explanation. Keep concise.\n</think>\nHere\u2019s a short,"
+    ]
+  },
+  "parity_half_vs_cold": {
+    "exact": 1,
+    "total": 4,
+    "max_lp_diff": 1.278719
+  },
+  "cold_fp8_config": {
+    "group_block_sizes": [
+      4224,
+      4224,
+      4224,
+      4224,
+      4224
+    ],
+    "needs_kv_cache_zeroing": true,
+    "num_blocks": 2448,
+    "bytes_per_block": 10813440
+  },
+  "cold_fp8_stock_vs_stock": {
+    "exact": 1,
+    "total": 4,
+    "max_lp_diff": 1.519352
+  },
+  "live_fp8_vs_cold_fp8_1": {
+    "exact": 2,
+    "total": 4,
+    "max_lp_diff": 1.56098
+  },
+  "live_fp8_vs_cold_fp8_2": {
+    "exact": 2,
+    "total": 4,
+    "max_lp_diff": 1.519507
+  },
+  "cold_fp8_sample_outputs": [
+    " Also mention that it's not about swapping to disk but about mapping virtual add",
+    " Provide code. Probably also explanation. Keep concise.\n</think>\nHere\u2019s a short,"
+  ],
+  "ok": true
+}

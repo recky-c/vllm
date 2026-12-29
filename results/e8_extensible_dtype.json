@@ -1,0 +1,96 @@
+{
+  "init": {
+    "extensible_enabled": true,
+    "base_ptr": "0x402000000",
+    "num_blocks": 2560,
+    "bytes_per_block": 9437184
+  },
+  "switch_fp8_1_cold_jit": {
+    "target_dtype": "fp8",
+    "extensible_enabled": true,
+    "base_ptr": "0x402000000",
+    "capacity_blocks": 5224,
+    "num_blocks": 5224,
+    "bytes_per_block": 131072,
+    "physical_bytes": 24687673344,
+    "needs_kv_cache_zeroing": false,
+    "total_ms": 9360.05,
+    "release_ms": 40.89,
+    "capture_ms": 9248.99,
+    "layer0_dtype": "fp8",
+    "layer0_has_query_quant": true,
+    "layer0_q_scale_device": "cuda:0"
+  },
+  "resize_in_fp8": {
+    "n_init": 5224,
+    "n_half": 2612,
+    "shrink_ms": 59.16,
+    "grow_ms": 18.65,
+    "base_ptr_stable": true,
+    "captures_before": 2,
+    "captures_after": 2,
+    "scheduler_blocks_after_grow": 5224
+  },
+  "switch_back_bf16": {
+    "target_dtype": "auto",
+    "extensible_enabled": true,
+    "base_ptr": "0x402000000",
+    "capacity_blocks": 2612,
+    "num_blocks": 2612,
+    "bytes_per_block": 262144,
+    "physical_bytes": 24687673344,
+    "needs_kv_cache_zeroing": false,
+    "total_ms": 3245.58,
+    "release_ms": 467.18,
+    "capture_ms": 2736.79,
+    "layer0_dtype": "auto",
+    "layer0_has_query_quant": false,
+    "layer0_q_scale_device": "cuda:0"
+  },
+  "resize_in_bf16": {
+    "n_init": 2612,
+    "n_half": 1306,
+    "shrink_ms": 58.81,
+    "grow_ms": 20.42,
+    "base_ptr_stable": true,
+    "captures_before": 3,
+    "captures_after": 3
+  },
+  "switch_fp8_2_warm": {
+    "target_dtype": "fp8",
+    "extensible_enabled": true,
+    "base_ptr": "0x402000000",
+    "capacity_blocks": 5224,
+    "num_blocks": 5224,
+    "bytes_per_block": 131072,
+    "physical_bytes": 24687673344,
+    "needs_kv_cache_zeroing": false,
+    "total_ms": 3637.09,
+    "release_ms": 457.39,
+    "capture_ms": 3121.97,
+    "layer0_dtype": "fp8",
+    "layer0_has_query_quant": true,
+    "layer0_q_scale_device": "cuda:0"
+  },
+  "parity_roundtrip_bf16_vs_stock": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0
+  },
+  "parity_fp8_1_vs_cold": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0
+  },
+  "parity_fp8_half_vs_cold": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0
+  },
+  "parity_fp8_2_vs_cold": {
+    "exact": 8,
+    "total": 8,
+    "max_lp_diff": 0.0
+  },
+  "ok": true
+}

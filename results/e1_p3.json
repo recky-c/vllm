@@ -1,0 +1,17 @@
+{
+  "n_init_blocks": 3208,
+  "n_new_blocks": 1069,
+  "shrink_pct": 66.7,
+  "running_before_pause": 16,
+  "running_after_keep_clear_pause": 0,
+  "waiting_after_keep_clear_pause": 16,
+  "preempted_via_pause_contract": 16,
+  "reconf_total_ms": 64.97,
+  "resize_only_ms": 60.47,
+  "completed_requests": 16,
+  "failed_requests": 0,
+  "max_running_after_cap_6": 6,
+  "steps_to_drain": 234,
+  "captures_before": 1,
+  "captures_after": 1
+}

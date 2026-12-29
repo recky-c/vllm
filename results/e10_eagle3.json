@@ -1,0 +1,109 @@
+{
+  "case": "eagle3",
+  "config": {
+    "model": "$MODEL_ROOT/Qwen3-4B",
+    "max_model_len": 2048,
+    "gpu_memory_utilization": 0.45,
+    "dtype": "bfloat16",
+    "speculative_config": {
+      "method": "eagle3",
+      "model": "$MODEL_ROOT/Qwen3-4B_eagle3",
+      "num_speculative_tokens": 3
+    },
+    "cold_half_parity": false
+  },
+  "n_init": 3248,
+  "n_half": 1624,
+  "group_block_sizes_init": [
+    64
+  ],
+  "needs_zeroing_init": false,
+  "kv_block_zeroer_init": false,
+  "baseline_stock_vs_stock": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "resize": {
+    "base_ptr_stable": true,
+    "captures_before": 1,
+    "captures_after": 1,
+    "shrink_ms_median": 61.53,
+    "grow_ms_median": 21.69
+  },
+  "half_vs_ref1": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "half_vs_ref2": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "regrow_vs_ref1": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "regrow_vs_ref2": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "dtype_switch_fp8": {
+    "block_size_before": 64,
+    "mamba_block_size_before": null,
+    "group_block_sizes_before": [
+      64
+    ],
+    "num_attention_layers": 37,
+    "draft_attn_layer_names_count": 1,
+    "draft_layers_in_attn_map": [
+      "model.layers.36.self_attn.attn"
+    ],
+    "extensible_used": false,
+    "total_ms": 12048.75,
+    "num_blocks_after": 6994,
+    "bytes_per_block_after": 131072,
+    "block_size_after": 64,
+    "mamba_block_size_after": null,
+    "group_block_sizes_after": [
+      64
+    ],
+    "needs_kv_cache_zeroing": false,
+    "kv_block_zeroer_built": false,
+    "sample_outputs": [
+      " Virtual memory management in GPU drivers involves allocating and managing memor",
+      " The function should take an integer n as input and return the nth Fibonacci num"
+    ]
+  },
+  "cold_fp8_config": {
+    "group_block_sizes": [
+      64
+    ],
+    "needs_kv_cache_zeroing": false,
+    "num_blocks": 6800,
+    "bytes_per_block": 131072
+  },
+  "cold_fp8_stock_vs_stock": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "live_fp8_vs_cold_fp8_1": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "live_fp8_vs_cold_fp8_2": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "cold_fp8_sample_outputs": [
+    " Virtual memory management in GPU drivers involves allocating and managing memor",
+    " The function should take an integer n as input and return the nth Fibonacci num"
+  ],
+  "ok": true
+}

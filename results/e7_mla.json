@@ -1,0 +1,63 @@
+{
+  "case": "mla",
+  "config": {
+    "model": "$MODEL_ROOT/DeepSeek-V2-Lite-Chat",
+    "tp": 1,
+    "max_model_len": 2048,
+    "gpu_memory_utilization": 0.6,
+    "trust_remote_code": true,
+    "dtype": "bfloat16",
+    "moe_backend": "triton"
+  },
+  "extensible_enabled": true,
+  "layout": "LBNHC",
+  "block_pool_ids": [
+    0
+  ],
+  "num_groups": 1,
+  "group_block_sizes": [
+    64
+  ],
+  "attn_backends": [
+    "FLASH_ATTN_MLA"
+  ],
+  "n_init": 12885,
+  "n_half": 6442,
+  "phys_init": 25650266112,
+  "base_ptr": "0x402000000",
+  "baseline_stock_vs_stock": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "resize_ok": true,
+  "base_ptr_stable": true,
+  "shrink_ms_median": 47.91,
+  "grow_ms_median": 23.35,
+  "captures_before": 1,
+  "captures_after": 1,
+  "parity_half_vs_stock": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "parity_regrow_vs_stock": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  },
+  "num_attention_layers": 0,
+  "num_mla_layers": 27,
+  "dtype_switch_fp8": {
+    "ok": false,
+    "error": "no Attention layers found (model uses MLAAttention)",
+    "block_size_before": [
+      64
+    ]
+  },
+  "parity_half_vs_cold": {
+    "exact": 4,
+    "total": 4,
+    "max_lp_diff": 0.0
+  }
+}
